@@ -455,6 +455,8 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [Explore Fabric Capacity Overview Events](https://learn.microsoft.com/en-us/fabric/real-time-hub/explore-fabric-capacity-overview-events)
 * [Manage Surge Protection](https://learn.microsoft.com/en-us/fabric/enterprise/surge-protection)
 * [What Is the Fabric Capacity Metrics App?](https://learn.microsoft.com/en-us/fabric/enterprise/metrics-app)
+* [Fabric On-Demand Billing and Zero-Provisioned F0 Capacity](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-on-demand-billing-and-zero-provisioned-f0-capacity-preview/5377585) Pay-per-use with no upfront commitment, or pair any F SKU with on-demand overflow
+* [On-Demand Billing Overview](https://learn.microsoft.com/en-us/fabric/enterprise/on-demand-billing), [Setup](https://learn.microsoft.com/en-us/fabric/enterprise/on-demand-billing-setup) and [Monitoring](https://learn.microsoft.com/en-us/fabric/enterprise/on-demand-billing-monitor)
 
 ## Security
 * [Fabric Security End to End - Whitepaper](https://learn.microsoft.com/en-us/fabric/security/white-paper-landing-page)
@@ -474,6 +476,9 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [Outbound Access Protection for Operations Agent](https://learn.microsoft.com/en-us/fabric/security/workspace-outbound-access-protection-operations-agent)
 * [Outbound Access Protection for Fabric Maps](https://learn.microsoft.com/en-us/fabric/security/workspace-outbound-access-protection-fabric-maps)
 * [Workspace OAP for Operations Agent and Fabric Maps Announcement](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Workspace-Outbound-Access-Protection-OAP-for-Operations-Agent/ba-p/5363817)
+* [Outbound Access Protection Expands to More Workloads](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/strengthening-security-in-microsoft-fabric-outbound-access-protection-expands-to/5454801) December 2026
+* [Workspace OAP for Power BI Semantic Models and Interactive Reports (GA)](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/workspace-outbound-access-protection-for-power-bi-semantic-models-and-interactiv/5435053)
+* [Paginated Reports Support Outbound Access Protection](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/paginated-reports-in-power-bi-support-outbound-access-protection-preview/5435045)
 
 ## OneLake
 *one drive for data*
@@ -501,6 +506,7 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [OneLake Consumption](https://learn.microsoft.com/en-us/fabric/onelake/onelake-consumption) How OneLake storage and transactions are billed
 * [Create a Dataverse Shortcut](https://learn.microsoft.com/en-us/fabric/onelake/create-dataverse-shortcut)
 * [What's New for Dataverse Fabric Link](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/What-s-new-for-Dataverse-Fabric-Link-More-control-stronger/ba-p/5279493)
+* [On-Demand Billing for OneLake](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/on-demand-billing-for-onelake-pay-only-for-what-you-use/5428932) Keep OneLake data accessible when capacity is paused or throttled
 
 *Community*
 * [Exploring Fabric OneLake vs Azure Data Lake Gen2 Storage Accounts](https://www.serverlesssql.com/onelake-storage/)
@@ -649,6 +655,8 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [SQLCon Barcelona 2026 - Advancing SQL with Greater Control, Scale and Intelligence](https://www.microsoft.com/en-us/sql-server/blog/2026/09/28/sqlcon-barcelona-2026-advancing-sql-with-greater-control-scale-and-intelligence/)
 * [Azure SQL Database Hyperscale Service Tier](https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale)
 * [Disconnected Operations for Azure Local](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-overview) Sovereign and disconnected SQL workloads
+* [What Is Microsoft Fabric HorizonDB?](https://learn.microsoft.com/en-us/fabric/database/horizondb/overview) Serverless, Fabric-native PostgreSQL (preview)
+* [Create a HorizonDB Database](https://learn.microsoft.com/en-us/fabric/database/horizondb/create) and [Connect to Fabric HorizonDB](https://learn.microsoft.com/en-us/fabric/database/horizondb/connect)
 
 ### Database Hub in Fabric
 *Unified control plane for discovering, monitoring and operating your whole database estate from Fabric*
@@ -703,6 +711,12 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [Using Custom SQL Pools to Balance Performance and Cost](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Using-Custom-SQL-Pools-to-balance-performance-and-cost-in-Fabric/ba-p/5359735)
 * [10 Things to Know About GPU-Powered Query Acceleration](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/10-Things-to-know-about-GPU-powered-Query-Acceleration-in-Fabric/ba-p/5359441)
 * [Upgrade Fabric Data Warehouse System File Version](https://learn.microsoft.com/en-us/fabric/data-warehouse/upgrade-warehouse) Required for Warehouse CI/CD 2.0
+* [The Next Chapter for CI/CD in Fabric Warehouse](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/the-next-chapter-for-cicd-in-fabric-warehouse-preview/5401222)
+* [Unifying SQL Pools - Upcoming Changes to UI and APIs](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/unifying-sql-pools-upcoming-changes-to-ui-and-apis/5397390)
+* [SQL Pool Insights (GA)](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/understand-how-much-compute-your-sql-pools-use-with-sql-pool-insights-generally-/5449414) See how much compute each SQL pool actually uses
+* [New Metadata Sync on SQL Analytics Endpoint (GA)](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-metadata-sync-on-sql-analytics-endpoint-generally-available/5446933) Lakehouse tables queryable with T-SQL within seconds
+* [Upgrade Existing SQL Analytics Endpoints to New Metadata Sync](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/upgrade-existing-sql-analytics-endpoints-with-the-new-metadata-sync-upgrade-apis/5446936) Preview upgrade APIs
+* [On-Demand Billing for Fabric Data Warehouse](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/on-demand-billing-for-fabric-data-warehouse-preview/5376329) and [Documentation](https://learn.microsoft.com/en-us/fabric/data-warehouse/on-demand-billing)
 
 ## Data Factory
 
@@ -900,6 +914,9 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [Streamlining Data-Driven Decisions: The Power BI Metric Sets](https://medium.com/@massamahesh/streamlining-data-driven-decisions-the-power-bi-fabric-metrics-layer-d15f1407d020)
 * [Deep dive into using notebooks with your semantic model](https://powerbi.microsoft.com/en-us/blog/deep-dive-into-using-notebooks-with-your-semantic-model-preview/)
 * [Optimizing text to sql - direct query mode](https://datamonkeysite.com/2025/04/10/experimenting-with-text-to-sql-lessons-from-optimizing-product-return-analysis/)
+* [Agentic Analytics Launcher from Power BI Desktop with VS Code](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/agentic-analytics-launcher-from-power-bi-desktop-with-vs-code/5438369)
+* [Retiring Standalone Power BI Copilot in Favor of Microsoft Copilot](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/retiring-standalone-power-bi-copilot-in-favor-of-microsoft-copilot-preview/5454486) Retirement on January 15, 2027
+* [Retirement of R and Python Visuals in Power BI](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/announcing-the-retirement-of-r-and-python-visuals-in-power-bi/5400748)
 
 ## Real-Time Analytics
 
@@ -938,10 +955,12 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [What's New in Fabric Eventstreams - 2026 Q2 Edition](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/What-s-New-in-Fabric-Eventstreams-2026-Q2-Edition/ba-p/5277663)
 * [Eventhouse for Data Engineers](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Eventhouse-for-data-engineers-A-faster-path-from-events-to/ba-p/5325610)
 * [From Factory Floor to Fabric - Securely Stream Private Data](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-factory-floor-to-Fabric-Securely-stream-private-data-with/ba-p/5362960)
+* [Azure Event Hubs Shortcuts to Fabric Eventstreams](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/azure-event-hubs-shortcuts-to-fabric-eventstreams-preview/5436803) Stream Event Hubs data without another copy, plus [Overview](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/event-hubs-shortcuts-overview) and [How-To](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/create-event-hubs-shortcut)
 
 ### Business Events and Event-Driven Patterns
 *Design guidance for the Business Events pillar in Real-Time hub*
 * [Create Business Events in Real-Time Hub](https://learn.microsoft.com/en-us/fabric/real-time-hub/business-events/create-business-events)
+* [Publish and Consume Business Events with Eventstream (GA)](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/publish-and-consume-business-events-with-eventstream-generally-available/5410767)
 * [Choose the Right Event Pillar - Business, Fabric and Azure Events](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Choose-the-right-event-pillar-in-Microsoft-Fabric-Business/ba-p/5331534)
 * [Design a Business Event Schema Consumers Can Act On](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Design-a-Business-Event-schema-that-consumers-can-act-on/ba-p/5331546)
 * [Five Business Event Scenarios and the Pattern They Share](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Five-Business-Event-scenarios-and-the-pattern-they-share/ba-p/5361411)
@@ -1173,6 +1192,7 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [Fabric IQ in Microsoft 365 Copilot Chat](https://learn.microsoft.com/en-us/fabric/iq/connectors/microsoft-365-copilot-overview)
 * [The Future of Conversational Analytics in Fabric](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/The-future-of-conversational-analytics-in-Fabric/ba-p/5302562)
 * [Advanced DAX Generation for Semantic Models in Fabric Data Agents](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Advanced-DAX-generation-for-semantic-models-in-Fabric-data/ba-p/5363136)
+* [Query Templates in Fabric Data Agents](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/query-templates-in-fabric-data-agents-faster-more-consistent-answers-for-sql-and/5462763) Faster, more consistent SQL and DAX answers (preview)
 * [Semantic Model Best Practices for Data Agents](https://learn.microsoft.com/en-us/fabric/data-science/semantic-model-best-practices)
 * [Use Sensitivity Labels to Improve AI Agent Accuracy](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-sensitivity-labels-to-improve-AI-Agents-accuracy-and/ba-p/5256054)
 * [Retirement of Fabric Data Agent Integration in Copilot in Power BI](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Retirement-of-Fabric-data-agent-integration-in-Copilot-in-Power/ba-p/5328344) Deprecation notice and migration path
