@@ -1124,6 +1124,30 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [From Prompt to Production - What's New in Fabric Apps](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/from-prompt-to-production-whats-new-in-fabric-apps/5369134) FabCon Europe 2026
 * [Anonymous Data Access in Fabric Apps](https://learn.microsoft.com/en-us/fabric/apps/anonymous-data-access)
 * [Rayfin SDK and CLI](https://aka.ms/rayfin)
+* [Create and Deploy Your First Fabric App with the Rayfin CLI](https://learn.microsoft.com/en-us/fabric/apps/create-app-with-cli)
+* [Deploy a Fabric App with GitHub Actions](https://learn.microsoft.com/en-us/fabric/apps/deploy-github-actions)
+* [Fabricator on GitHub](https://github.com/microsoft/rayfin-fabricator) Desktop workbench to chat-build, preview and ship Rayfin apps to Fabric
+* [Fabricator Documentation](https://spatney.github.io/rayfin-fabricator/docs) and [Intro Video](https://www.youtube.com/watch?v=4T1oQmT8Bks)
+* [Curious About Building a Fabric App? Start Here!](https://community.fabric.microsoft.com/blog/community_blog/curious-about-building-a-fabric-app-start-here/5420067) Community guide to every on-ramp, from prompts to GitHub deployments
+* [Fabric Apps Gallery](https://aka.ms/FabricAppsGallery) Community-built apps to explore
+
+*Data Days Sessions (Microsoft Reactor)*
+* [Let's Build Our First Fabric App](https://developer.microsoft.com/en-us/reactor/events/27707/)
+* [How Copilot, Fabric IQ, Fabric Apps and Your Data Fit Together](https://developer.microsoft.com/en-us/reactor/events/27715/)
+* [From Insight to Action - Build a Real Workplace App](https://developer.microsoft.com/en-us/reactor/events/27723/)
+* [Fabric Apps in Action - What the Community Built](https://developer.microsoft.com/en-us/reactor/events/27717/)
+
+*Community*
+* [Fabric Apps Write-Back Dashboard Tutorial](https://www.valeriejunk.nl/fabric-apps-write-back-dashboard-tutorial/)
+* [Fabric Apps - Agentic Development with CI/CD Across DEV and PROD](https://imfabric.dev/articles/working-with-fabric-apps/)
+* [Fabric Apps - From Pipeline to Push-Button App](https://www.youranalyticalbridge.com/3436425_fabric-apps-from-pipeline-to-push-button-app)
+* [Building Inclusive Fabric Apps - Who's Responsible?](https://data-tides.com/2026/11/02/building-inclusive-fabric-apps/) and the companion [Accessibility Agent Skill](https://github.com/Juls-BI/fabric-apps-accessibility-skill)
+* [Custom React Analytics App with Fabric, Rayfin CLI and GraphQL](https://github.com/muhammadzainqazi/ai-customer-feedback-intelligence)
+* [Building a Fabric App Using Fabricator](https://www.youtube.com/watch?v=lxD4VjrRKMw)
+* [Build Microsoft Fabric Data Apps with Rayfin CLI](https://www.youtube.com/watch?v=Q_bAb7Ajqx0)
+* [Inventory and Forecast App with Write-Back](https://www.youtube.com/watch?v=rNOUlJ54f8U)
+* [Fabric App + AI - End-to-End Development Without Coding](https://www.youtube.com/watch?v=2XNIFNwRKIE)
+* [Rayfin Hot New Features - Agentic Thinking](https://www.youtube.com/watch?v=Nw-IrAZp7FQ)
 
 ## Model Context Protocol
 * [Agentic Fabric - How MCP Is Turning Your Data Platform into an AI-Native System](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Agentic-Fabric-How-MCP-is-turning-your-data-platform-into-an-AI/ba-p/5172009)
