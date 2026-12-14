@@ -394,6 +394,8 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [End to End Analytics with NY City Taxi Yellow cab data](https://www.youtube.com/watch?v=CtH1C2EP7e4)
 * [Enterprise Grade RAG with Fabric using Cosmos DB and DiskANN](https://www.youtube.com/watch?v=vDAc7RcAAdk)
 * [Performance Optimization - Native Execyution Engine](https://www.data-traveling.com/articles/performance-optimization-with-native-execution-engine-for-fabric-spark)
+* [Mapping Data Flows in Fabric: ADF Migration Without a Spark Rewrite](https://www.youtube.com/watch?v=k87-hChENf0) The Trusted Advisor
+* [Mapping Data Flows in Fabric Hands-on: Upgrade, Run, Compare](https://www.youtube.com/watch?v=We38d1GbUGw) The Trusted Advisor
       
 ## Learning
 
@@ -529,6 +531,7 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [Migration Assistant for SQL Database in Fabric](https://blog.fabric.microsoft.com/blog/introducing-migration-assistant-for-sql-database-in-fabric-preview)
 * [Fabric Migration Assistant for SQL Database Documentation](https://learn.microsoft.com/en-us/fabric/database/sql/migration-assistant) Generally available August 2026
 * [Migration Planning for Azure Data Factory to Fabric Data Factory](https://learn.microsoft.com/en-us/fabric/data-factory/migrate-planning-azure-data-factory)
+* [Upgrade Azure Data Factory Pipelines with Mapping Data Flows to Fabric](https://learn.microsoft.com/en-us/fabric/data-factory/dataflow-gen2-mapping-data-flows-transforms-upgrade) Generally available November 2026
 * [Databricks Migration Skill](https://github.com/microsoft/skills-for-fabric/tree/main/skills/databricks-migration)
 * [HDInsight Migration Skill](https://github.com/microsoft/skills-for-fabric/tree/main/skills/hdinsight-migration)
 * [Key Considerations](https://medium.com/@robertcas/migrate-not-just-from-azure-synapse-to-fabric-synapse-key-considerations-d0373499c7d9) Azure Synapse to Fabric
