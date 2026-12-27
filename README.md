@@ -607,6 +607,7 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [Bring Your Snowflake Iceberg Tables to OneLake with Fabric Mirroring](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-Snowflake-Iceberg-tables-to-OneLake-with-Fabric/ba-p/5301177)
 * [Connect Securely to Snowflake in Fabric Pipelines and Copy Jobs](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Connect-securely-to-Snowflake-in-Fabric-Pipelines-and-Copy-Jobs/ba-p/5363159)
 * [Configure Snowflake in a Copy Activity](https://learn.microsoft.com/en-us/fabric/data-factory/connector-snowflake-copy-activity)
+* [Snowflake to Microsoft Fabric Migration Guide](https://metricoak.com/insights/snowflake-to-microsoft-fabric-migration) Mirroring first, then converting Snowflake SQL, streams and tasks (by Metric Oak)
 * [Microsoft and Snowflake's Commitment to Apache Ossie](https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Microsoft-Snowflake-s-Commitment-to-Apache-Ossie/ba-p/5369534) Vendor-neutral standard for semantic interoperability across platforms
 
 ### Databricks Interoperability
