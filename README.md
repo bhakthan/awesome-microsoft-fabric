@@ -213,7 +213,7 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [How Spark compute works in Fabric](https://learn.microsoft.com/en-us/fabric/data-engineering/spark-compute)
 * [AI Functions in Fabric](https://blog.fabric.microsoft.com/en-us/blog/announcing-ai-functions-for-easy-llm-powered-data-enrichment/)
 * [AI Skill improvements](https://blog.fabric.microsoft.com/en-us/blog/new-improvements-coming-to-the-ai-skill?ft=All)
-* [Store and access your Iceberg data in OneLake using Snowflake and Shortcuts](https://support.fabric.microsoft.com/en-us/blog/store-and-use-your-snowflake-iceberg-data-in-onelake?ft=All)
+* [Store and access your Iceberg data in OneLake using Snowflake and Shortcuts](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/store-and-access-your-iceberg-data-in-onelake-using-snowflake-and-shortcuts/5173035)
 * [Unlock Iceberg data in onelake](https://blog.fabric.microsoft.com/en-US/blog/unlock-the-power-of-your-iceberg-data-in-onelake/)
 * [Fabric Migration Assistant for Datawarehouse / Synapse Migration to Fabric](https://blog.fabric.microsoft.com/en-us/blog/public-preview-of-migration-assistant-for-fabric-data-warehouse)
 * [Playbook for Metadata driven lakehouse implementation](https://blog.fabric.microsoft.com/en-sg/blog/playbook-for-metadata-driven-lakehouse-implementation-in-microsoft-fabric?ft=All)
@@ -602,7 +602,7 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [Mirrored Databases from Snowflake](https://learn.microsoft.com/en-us/fabric/mirroring/snowflake) Continuously replicate Snowflake data into OneLake with no ETL
 * [Tutorial: Configure a Mirrored Database from Snowflake](https://learn.microsoft.com/en-us/fabric/mirroring/snowflake-tutorial) End-to-end walkthrough for mirroring Snowflake into Fabric
 * [Use Iceberg Tables with OneLake](https://learn.microsoft.com/en-us/fabric/onelake/onelake-iceberg-tables) Shortcut to Snowflake-managed Iceberg tables and virtualize as Delta
-* [Store and Use Your Snowflake Iceberg Data in OneLake](https://support.fabric.microsoft.com/en-us/blog/store-and-use-your-snowflake-iceberg-data-in-onelake?ft=All) Zero-copy access to Snowflake Iceberg tables via shortcuts
+* [Store and Use Your Snowflake Iceberg Data in OneLake](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/store-and-access-your-iceberg-data-in-onelake-using-snowflake-and-shortcuts/5173035) Zero-copy access to Snowflake Iceberg tables via shortcuts
 * [Unlock the Power of Your Iceberg Data in OneLake](https://blog.fabric.microsoft.com/en-US/blog/unlock-the-power-of-your-iceberg-data-in-onelake/) Bi-directional Delta and Iceberg metadata virtualization
 * [Bring Your Snowflake Iceberg Tables to OneLake with Fabric Mirroring](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-Snowflake-Iceberg-tables-to-OneLake-with-Fabric/ba-p/5301177)
 * [Connect Securely to Snowflake in Fabric Pipelines and Copy Jobs](https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Connect-securely-to-Snowflake-in-Fabric-Pipelines-and-Copy-Jobs/ba-p/5363159)
