@@ -394,8 +394,8 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [End to End Analytics with NY City Taxi Yellow cab data](https://www.youtube.com/watch?v=CtH1C2EP7e4)
 * [Enterprise Grade RAG with Fabric using Cosmos DB and DiskANN](https://www.youtube.com/watch?v=vDAc7RcAAdk)
 * [Performance Optimization - Native Execyution Engine](https://www.data-traveling.com/articles/performance-optimization-with-native-execution-engine-for-fabric-spark)
-* [Mapping Data Flows in Fabric: ADF Migration Without a Spark Rewrite](https://www.youtube.com/watch?v=k87-hChENf0) The Trusted Advisor
-* [Mapping Data Flows in Fabric Hands-on: Upgrade, Run, Compare](https://www.youtube.com/watch?v=We38d1GbUGw) The Trusted Advisor
+* [AI-ready data integration with Fabric Data Factory (BRK353)](https://www.youtube.com/watch?v=MbHxAdZqUd0&t=1071s) Microsoft Ignite 2026, includes the Mapping Data Flow transforms GA demo
+* [Create and run Mapping Data Flow transforms in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/data-factory/dataflow-gen2-mapping-data-flows-transforms#create-new-mapping-data-flow-transforms-in-fabric) Microsoft Learn video
       
 ## Learning
 
