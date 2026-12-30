@@ -1163,6 +1163,7 @@ Blogs to empower teams that are looking to transform the organization with Micro
 * [Local GraphQL MCP Server for AI Agents](https://learn.microsoft.com/en-us/fabric/data-engineering/api-graphql-local-model-context-protocol)
 * [Skills for Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/fundamentals/skills-for-fabric-overview) Workload-specific guidance for AI coding agents
 * [Agent Skills for Fabric on GitHub](https://github.com/microsoft/skills-for-fabric)
+* [PBI Doc Generator](https://github.com/djrien-ai/pbi-doc-generator) Open-source, 100% local Power BI & Microsoft Fabric documentation portal, medallion lineage (PySpark/Spark SQL Notebooks, Lakehouses, Dataflows Gen2, Direct Lake), governance auditing, and 14-tool stdio MCP server
 
 ## Developer Tools and CI/CD
 * [Fabric CLI](https://microsoft.github.io/fabric-cli/)
